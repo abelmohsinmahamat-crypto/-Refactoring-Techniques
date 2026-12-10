@@ -1,0 +1,25 @@
+{
+  "name": "shopping-cart-refactoring",
+  "version": "1.0.0",
+  "description": "A modular shopping cart system using clean code and design patterns",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "javascript",
+    "refactoring",
+    "design-patterns",
+    "shopping-cart"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
